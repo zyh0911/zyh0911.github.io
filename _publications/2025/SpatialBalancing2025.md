@@ -1,14 +1,13 @@
 <!-- ---
-title:          "Spatial Balancing: Harnessing Spatial Reasoning to Balance Scientific Exposition and Narrative Engagement in LLM-assisted Science Communication Writing"
+title:          "Spatial Balancing: Designing an LLM-Powered Spatial Externalization Interface for Iterative Science Communication Writing"
 date:           2025-09-17 00:00:00 +0000
 selected:       false
-pub:            " CHI 2026"
-pub_pre:        "Submitted to"
-# pub_post:       " Under review."
-# pub_date:       "2025"
+pub:            "ACM Designing Interactive Systems Conference (DIS)"
+pub_pre:        ""
+pub_date:       "2026"
 # semantic_scholar_id:   # use this to retrieve citation count
 abstract: >-
-  Balancing scientific exposition and narrative engagement is a central challenge in science communication. To examine how to achieve balance, we conducted a formative study with four science communicators and a literature review of science communication practices, focusing on their workflows and strategies. These insights revealed how creators iteratively shift between exposition and engagement but often lack structured support. Building on this, we developed SpatialBalancing, a co-writing system that connects human spatial reasoning with the linguistic intelligence of large language models. The system visualizes revision trade-offs in a dual-axis space, where users select strategy-based labels to generate, compare, and refine versions during the revision process. This spatial externalization transforms revision into spatial navigation, enabling intentional iterations that balance scientific rigor with narrative appeal. In a within-subjects study (N=16), SpatialBalancing enhanced metacognitive reflection, flexibility, and creative exploration, demonstrating how coupling spatial reasoning with linguistic generation fosters monitoring in iterative science communication writing.
+  Science communication revision requires writers to dynamically balance scientific exposition and narrative engagement - a process where writers often struggle with competing directions. Existing LLM-assisted tools help with co-writing, but offer limited support for navigating this iterative, multi-directional revision process. To address this gap, we designed Spatial Balancing, an exploratory revision environment that maps rhetorical goals and revision strategies onto a two-dimensional spatial canvas for experienced science communication creators with domain expertise but lacking formal professional training. By building a design space of communication strategies and embedding them into a spatial exploratory canvas, our system treats feedback as navigational cues rather than prescriptive judgments. Our findings show that this integrated revision environment helps writers stay focused on writing goals, reason about revision as trajectories, and explore alternatives, which supports greater metacognitive control and confidence without increasing workload. This work highlights the value of spatially externalized revision environments for supporting iterative, reflective thinking during LLM-assisted writing.
 cover:          /assets/images/covers/Eui.png
 authors:
   - Kexue Fu
@@ -22,9 +21,9 @@ authors:
   - Shengdong Zhao
   - Qinyuan Lei
 links:
-    paper: https://arxiv.org/abs/2509.13742
-    pdf: /assets/pdf/13742v2.pdf
+    paper: https://doi.org/10.1145/3800645.3812998
+    arxiv: https://arxiv.org/abs/2509.13742
+    pdf: /assets/pdf/SpatialBalancing.pdf
     demo: https://youtu.be/MZ6VqAGgAHk
     # Code: https://github.com/xxx
 --- -->
-

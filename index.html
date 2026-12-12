@@ -9,6 +9,10 @@ navbar_title: Home
 
 {% include widgets/debug_url.html %}
 
+{% if site.data.display.homepage.show_research_directions %}
+    {% include widgets/research_card.html %}
+{% endif %}
+
 {% if site.data.display.homepage.show_experience %}
     {% include widgets/experience_card.html %}
 {% endif %}

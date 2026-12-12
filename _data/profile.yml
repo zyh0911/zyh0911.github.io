@@ -15,16 +15,16 @@ linkedin: yihang-zuo-69222b259
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    Hi, I am Yihang Zuo, a PhD student at Arizona State University advised by <a href="https://faculty.engineering.asu.edu/dfan/" target="_blank">Prof. Deliang Fan</a>.
+    Hi, I am Yihang Zuo, a second-year PhD student at Arizona State University advised by <a href="https://faculty.engineering.asu.edu/dfan/" target="_blank">Prof. Deliang Fan</a>.
     Previously, I received my M.S. degree from The Hong Kong University of Science and Technology (Guangzhou) co-advised by 
     <a href="https://www.yuzhe-ma.com/" target="_blank">Prof. Yuzhe Ma</a> and 
     <a href="https://jyhuang91.github.io/" target="_blank">Prof. Jiayi Huang</a>,
     and B.S. degree from South China University of Technology.
-    I have interned at the Shanghai AI Laboratory under the guidance of <a href="https://zleonhe.github.io/" target="_blank">Prof. Zhuolun He</a> and <a href="https://www.cse.cuhk.edu.hk/~byu/" target="_blank">Prof. Bei Yu</a>.
+    I have interned at the <a href="https://www.shlab.org.cn/" target="_blank">Shanghai AI Laboratory</a>  under the guidance of <a href="https://zleonhe.github.io/" target="_blank">Prof. Zhuolun He</a> and <a href="https://www.cse.cuhk.edu.hk/~byu/" target="_blank">Prof. Bei Yu</a>.
   </p>
   <p>
-    My research interests include <strong>KV Cache Optimization</strong>, <strong>AI accelerator</strong>, <strong>Design Space Exploration</strong>, 
-    <strong>Efficient AI</strong>, and <strong>EDA</strong>.
+    My research interests include <strong>AI accelerator design</strong>, 
+    <strong>efficient AI on edge devices</strong>, <strong>AI for chip design</strong>, and <strong>EDA</strong>.
   </p>
   <p>
     I'm always happy to connect and discuss possible collaborations.
@@ -53,6 +53,8 @@ academic_services:
   date: 2025 
 - name: JETCAS/AAAI/DATE/ACL Reviewer
   date: 2026
+- name: DATE/ISCAS Reviewer
+  date: 2027
   
 experience:
 - name: Shanghai Artificial Intelligence Laboratory
