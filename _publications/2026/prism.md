@@ -1,6 +1,6 @@
 ---
 title:          "PRISM: A Programming-Free On-Device Multi-task Adaptation Framework for ReRAM-based Computing-in-Memory Accelerator"
-date:           2026-07-11 00:00:00 +0000
+date:           2026-11-08 00:00:00 +0000
 selected:       true
 pub:            "ACM/IEEE International Conference on Computer-Aided Design (ICCAD)"
 pub_pre:        ""

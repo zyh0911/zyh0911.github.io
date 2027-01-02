@@ -1,6 +1,6 @@
-<!-- ---
+---
 title:          "Spatial Balancing: Designing an LLM-Powered Spatial Externalization Interface for Iterative Science Communication Writing"
-date:           2025-09-17 00:00:00 +0000
+date:           2026-06-13 00:00:00 +0000
 selected:       false
 pub:            "ACM Designing Interactive Systems Conference (DIS)"
 pub_pre:        ""
@@ -26,4 +26,4 @@ links:
     pdf: /assets/pdf/SpatialBalancing.pdf
     demo: https://youtu.be/MZ6VqAGgAHk
     # Code: https://github.com/xxx
---- -->
+---

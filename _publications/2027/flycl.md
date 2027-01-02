@@ -1,6 +1,6 @@
 ---
 title:          "FlyCL: Memory-efficient Sparse Forward-only Continual Learning"
-date:           2026-11-17 00:00:00 +0000
+date:           2027-03-22 00:00:00 +0000
 selected:       true
 pub:            "Design, Automation & Test in Europe Conference (DATE)"
 pub_pre:        ""

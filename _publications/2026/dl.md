@@ -1,7 +1,7 @@
 ---
 title:          "Dominant-Layer ZO: A Single Layer Dominates Zeroth-Order Fine-Tuning of LLMs"
-date:           2026-07-11 00:00:00 +0000
-selected:       true
+date:           2026-12-08 00:00:00 +0000
+selected:       false
 pub:            "Conference on Neural Information Processing Systems (NeurIPS)"
 pub_pre:        ""
 pub_date:       "2026"

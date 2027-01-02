@@ -1,6 +1,6 @@
 ---
 title:          " Harmony: A Hardware-Mapping Co-Exploration Framework for Hybrid CIM-based Vision Transformer Accelerator"
-date:           2025-11-17 00:00:00 +0000
+date:           2026-04-08 00:00:00 +0000
 selected:       true
 pub:            "International Symposium on Quality Electronic Design (ISQED)"
 # pub_post:       " Under review."

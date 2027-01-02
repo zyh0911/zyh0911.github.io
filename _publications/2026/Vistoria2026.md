@@ -1,6 +1,6 @@
-<!-- ---
+---
 title:          "Vistoria: A Multimodal System to Support Fictional Story Writing through Instrumental Image-Text Co-Editing"
-date:           2025-09-17 00:00:00 +0000
+date:           2026-04-13 00:00:00 +0000
 selected:       false
 pub:            "ACM CHI Conference on Human Factors in Computing Systems (CHI)"
 pub_pre:        ""
@@ -23,4 +23,4 @@ links:
     pdf: /assets/pdf/Vistoria.pdf
     demo: https://youtu.be/JWaj2VJG5lU
     # Code: https://github.com/xxx
---- -->
+---

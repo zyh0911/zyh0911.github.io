@@ -1,7 +1,7 @@
 ---
 title:          "Optimizing Heterogeneous Compute-in-Memory with Hybrid Dataflow and In-Network Reduction for Vision Transformer"
 date:           2025-08-01 00:00:00 +0000
-selected:       true
+selected:       false
 pub:            "International Symposium on Low Power Electronics and Design (ISLPED)"
 pub_date:       "2025"
 # semantic_scholar_id:   # use this to retrieve citation count
